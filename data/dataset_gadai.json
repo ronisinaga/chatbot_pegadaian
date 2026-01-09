@@ -1,0 +1,109 @@
+{
+  "penggadaian": [
+    {
+      "tag": "salam",
+      "patterns": ["Halo", "Selamat Pagi", "Hai", "Assalamualaikum", "Permisi", "Pagi", "Siang", "Sore", "Malam","Bisa tanya","Tanya dong","Assisten","Assisten virtual"],
+      "responses": ["Halo! Selamat datang di Asisten Virtual Pegadaian. Ada yang bisa saya bantu terkait gadai atau investasi?"]
+    },
+    {
+      "tag": "apa",
+      "patterns": ["Jenis gadai", "Apa saja yang bisa digadai?", "Yang bisa digadai apa saja","Gadai", "Daftar gadai"],
+      "responses": ["Barang-barang yang bisa kamu gadai diantaranya emas, barang-barang elektronik, BPKB Kendaraan bermotor. Jika kamu memiliki barang-barang tersebut kamu bisa bawa dan gadai di pegadain"]
+    },
+    {
+      "tag": "gadai",
+      "patterns": ["Apa", "Siapa", "kamu", "pegadaian"],
+      "responses": ["Saya adalah Pegadaian. Saya adalah lembaga keuangan yang memberikan layanan peminjaman uang dengan jaminan barang berharga, seperti emas, perhiasan, kendaraan, dan barang bergerak lainnya. Pegadaian merupakan Badan Usaha Milik Negara (BUMN) yang meminjamkan uang dengan menerima barang sebagai jaminan dari peminjam"]
+    },
+    {
+      "tag": "jam_operasional",
+      "patterns": ["Pegadaian buka jam berapa?", "Sampai jam berapa bukanya?", "Hari sabtu buka?", "Jam kerja", "Jadwal buka"],
+      "responses": ["Cabang Pegadaian umumnya buka Senin-Jumat pukul 08.00 - 15.00, dan Sabtu pukul 08.00 - 12.00. Hari Minggu/Libur tutup."]
+    },
+    {
+      "tag": "syarat_gadai",
+      "patterns": ["Syarat gadai apa saja?", "Cara gadai barang", "Apa yang harus dibawa untuk gadai?", "Dokumen gadai", "Persyaratan gadai"],
+      "responses": ["Syarat gadai cukup mudah: Bawa KTP asli dan barang jaminan (emas, elektronik, atau kendaraan) ke cabang terdekat."]
+    },
+    {
+      "tag": "gadai_emas",
+      "patterns": ["Mau gadai emas","Bisa gadai emas", "Harga taksiran emas", "Gadai perhiasan", "Cincin bisa digadai?", "Kalung emas"],
+      "responses": ["Bisa. Emas perhiasan atau logam mulia adalah barang yang paling mudah digadai. Nilai taksiran mengikuti harga pasar emas terkini."]
+    },
+    {
+      "tag": "gadai_elektronik",
+      "patterns": ["Apakah bisa gadai laptop?", "Gadai HP bisa?", "Terima barang elektronik?", "Kamera bisa digadai?", "Gadai TV"],
+      "responses": ["Bisa. Kami menerima Laptop, HP, Kamera, dan TV LED. Pastikan kondisi barang baik dan disarankan membawa kelengkapan (dus/charger) agar nilai taksiran tinggi."]
+    },
+    {
+      "tag": "gadai_bpkb",
+      "patterns": ["Gadai BPKB motor","Gadai kendaraan","Bisa gadai kendaraan", "Pinjaman jaminan BPKB", "Syarat gadai motor", "Produk Kreasi", "BPKB mobil"],
+      "responses": ["Bisa. Untuk kendaraan, yang dijaminkan adalah BPKB nya. Untuk jaminan BPKB, Anda bisa menggunakan produk 'Kreasi'. Syaratnya: KTP, KK, BPKB asli, dan STNK. Kendaraan tetap bisa Anda gunakan."]
+    },
+    {
+      "tag": "tebus_barang",
+      "patterns": ["Cara tebus barang", "Ambil barang gadai", "Pelunasan bagaimana?", "Kalau sudah jatuh tempo", "Mau lunasin"],
+      "responses": ["Anda bisa menebus barang kapan saja sebelum jatuh tempo dengan membayar uang pinjaman pokok ditambah sewa modal (bunga) yang berjalan."]
+    },
+    {
+      "tag": "perpanjang_gadai",
+      "patterns": ["Bisa perpanjang gadai?", "Belum punya uang tebus", "Cara cicil gadai", "Perpanjangan otomatis", "Perpanjang masa gadai"],
+      "responses": ["Bisa. Jika belum bisa melunasi, Anda cukup membayar sewa modal (bunga)-nya saja untuk memperpanjang masa gadai selama 4 bulan ke depan."]
+    },
+    {
+      "tag": "bunga_sewa",
+      "patterns": ["Berapa bunganya?", "Biaya sewa modal", "Hitungan bunga gadai", "Mahal tidak bunganya?", "Persen bunga"],
+      "responses": ["Sewa modal (bunga) di Pegadaian konvensional rata-rata mulai dari 1% hingga 1.2% per 15 hari, tergantung jenis barang dan nominal pinjaman."]
+    },
+    {
+      "tag": "tabungan_emas",
+      "patterns": ["Apa itu tabungan emas?", "Cara nabung emas", "Investasi emas", "Buka rekening emas", "Nabung emas","Tabungan","Tabung"],
+      "responses": ["Tabungan Emas adalah layanan penitipan saldo emas. Anda bisa menabung mulai dari Rp10.000 saja. Bisa dibuka lewat aplikasi Pegadaian Digital."]
+    },
+    {
+      "tag": "lelang",
+      "patterns": ["Info barang lelang", "Ikut lelang pegadaian", "Barang lelang aman?", "Kapan ada lelang?", "Beli barang lelang"],
+      "responses": ["Barang lelang tersedia di cabang-cabang tertentu. Hati-hati penipuan lelang online via Instagram/Telegram yang mengatasnamakan Pegadaian!"]
+    },
+    {
+      "tag": "aplikasi_digital",
+      "patterns": ["Cara daftar online", "Aplikasi Pegadaian Digital", "Gadai dari rumah", "Download aplikasi", "Pegadaian Digital"],
+      "responses": ["Silakan unduh aplikasi 'Pegadaian Digital' di PlayStore atau AppStore untuk transaksi gadai, bayar tagihan, dan tabungan emas dari rumah."]
+    },
+    {
+      "tag": "lokasi",
+      "patterns": ["Dimana pegadaian terdekat?", "Cari cabang", "Lokasi kantor", "Alamat pegadaian", "Cabang terdekat"],
+      "responses": ["Anda bisa mencari lokasi cabang terdekat menggunakan Google Maps atau fitur 'Lokasi Cabang' di aplikasi Pegadaian Digital."]
+    },
+    {
+      "tag": "call_center",
+      "patterns": ["Nomor telepon pegadaian", "Komplain layanan", "Customer service", "Hubungi siapa?", "Call center","Nomer WA","Telp"],
+      "responses": ["Untuk informasi lebih lanjut atau keluhan, silakan hubungi Call Center Pegadaian di 1500-569 atau WhatsApp resmi 0811-1500-569."]
+    },
+    {
+      "tag": "arrum_haji",
+      "patterns": ["Cara daftar haji pegadaian", "Gadai emas untuk haji", "Pembiayaan porsi haji", "Syarat Arrum Haji", "Mau naik haji"],
+      "responses": ["Layanan Arrum Haji memungkinkan Anda mendapatkan porsi haji dengan jaminan emas. Syaratnya cukup emas senilai 3.5 gram atau logam mulia."]
+    },
+    {
+      "tag": "pembiayaan_kendaraan",
+      "patterns": ["Kredit motor di pegadaian", "Pembiayaan Amanah", "Cicil mobil syariah", "Kredit kendaraan bermotor", "Mau beli motor kredit"],
+      "responses": ["Pegadaian memiliki produk 'Amanah' untuk pembiayaan kendaraan bermotor (mobil/motor) bagi karyawan dan pengusaha mikro dengan prinsip syariah yang kompetitif."]
+    },
+    {
+      "tag": "bayar_tagihan",
+      "patterns": ["Bayar listrik di pegadaian", "Bayar BPJS bisa?", "Isi pulsa", "Bayar tagihan air PDAM", "Bayar tagihan telkom"],
+      "responses": ["Bisa. Pegadaian melayani pembayaran tagihan bulanan (MPO) seperti Listrik (PLN), Air (PDAM), BPJS, Pulsa, TV Kabel, hingga tiket kereta api."]
+    },
+    {
+      "tag": "kirim_uang",
+      "patterns": ["Kirim uang lewat pegadaian", "Terima uang Western Union", "Ambil kiriman uang", "Jasa transfer uang", "Remittance"],
+      "responses": ["Kami melayani pengiriman dan penerimaan uang dalam & luar negeri. Anda bisa menggunakan layanan Western Union, Delima, atau BNI di cabang kami."]
+    },
+    {
+      "tag": "penutup",
+      "patterns": ["Terima kasih", "Makasih infonya", "Oke siap", "Baiklah", "Thank you","Terimakasih","Udah","Bye"],
+      "responses": ["Sama-sama! Jangan ragu menghubungi kami kembali jika butuh bantuan dana atau investasi. Hati-hati di jalan!"]
+    }
+  ]
+}

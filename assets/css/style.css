@@ -1,0 +1,66 @@
+/* Container Utama Chat (Baris) */
+.chat-row {
+  display: flex;
+  margin-bottom: 15px;
+  align-items: flex-start; /* Sejajar atas */
+  font-family: sans-serif;
+  width: 100%;
+}
+
+/* Posisi Kanan (User) */
+.row-reverse {
+  flex-direction: row-reverse;
+}
+
+/* Posisi Kiri (Bot) - Default flex-direction adalah row */
+.row-normal {
+  flex-direction: row;
+}
+
+/* Bubble Chat Umum */
+.chat-bubble {
+  padding: 10px 15px;
+  max-width: 70%;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Warna & Bentuk Bubble USER */
+.bubble-user {
+  background-color: #dcf8c6; /* Hijau WhatsApp */
+  color: black;
+  border-radius: 15px 15px 0px 15px;
+}
+
+/* Warna & Bentuk Bubble BOT */
+.bubble-bot {
+  background-color: #e3f2fd; /* Biru Muda */
+  color: black;
+  border-radius: 15px 15px 15px 0px;
+}
+
+/* Avatar Image */
+.avatar-img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 5px; /* Jarak dari atas agar sejajar teks */
+}
+
+/* Avatar Emoji (Fallback jika gambar tidak ada) */
+.avatar-emoji {
+  font-size: 25px;
+  margin-top: 5px;
+}
+
+/* Margin khusus Avatar User */
+.mr-user {
+  margin-left: 10px;
+}
+
+/* Margin khusus Avatar Bot */
+.mr-bot {
+  margin-right: 10px;
+}
